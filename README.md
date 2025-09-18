@@ -92,7 +92,7 @@ terraform -version
 terraform init
 ```
 
-<img src="images/ii-tp-1.png" alt="Terraform Init" width="400"/>
+<img src="images/ti-tp-1.png" alt="Terraform Init" width="400"/>
 
 ### Review the Terraform Plan
 
